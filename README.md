@@ -167,31 +167,6 @@ The chatbot automatically detects the user's language and generates responses in
 
 ---
 
-# 📸 Screenshots
-
-### Home Screen
-
-> *(Add screenshot here)*
-
----
-
-### Chat Interface
-
-> *(Add screenshot here)*
-
----
-
-### Image Understanding
-
-> *(Add screenshot here)*
-
----
-
-### PDF Question Answering
-
-> *(Add screenshot here)*
-
----
 
 # 📈 Future Improvements
 
